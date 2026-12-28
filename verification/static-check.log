@@ -1,0 +1,15 @@
+PASS S01 reference has a complete HTML entry | reference/index.html
+PASS S02 no external runtime dependencies | external URL scan
+PASS S03 three scenarios are configured | count=3
+PASS S04 each scenario supplies drawing/transfer/success copy | 12 stage records checked
+PASS S05 configuration version is mirrored in file:// bootstrap | 1.0.0
+PASS S06 core accessibility semantics are present | progressbar + live region + skip link
+PASS S07 all three phases and success check path exist | HTML state hooks
+PASS S08 interactive controls cover replay, pause, speed and scenarios | control hooks
+PASS S09 reduced-motion behavior exists in CSS and JS | CSS override + media query + shorter state duration
+PASS S10 animation avoids layout-heavy top/left/width keyframes | transform/opacity keyframes
+PASS S11 SVG uses a non-zero circular progress geometry | r=204 and computed circumference
+PASS S12 responsive breakpoints and overflow containment exist | 960/720 px breakpoints
+PASS S13 no tracking, analytics, remote fonts or third-party calls | privacy scan
+PASS S14 loader-clock progression is bounded without setInterval drift | rAF delta capped at 50 ms
+SUMMARY passed=14 failed=0

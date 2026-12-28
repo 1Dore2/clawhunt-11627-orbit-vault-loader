@@ -1,0 +1,92 @@
+{
+  "generatedAt": "2026-12-28T04:08:04.215Z",
+  "node": "v24.19.0",
+  "passed": 14,
+  "failed": 0,
+  "results": [
+    {
+      "id": "S01",
+      "label": "reference has a complete HTML entry",
+      "passed": true,
+      "evidence": "reference/index.html"
+    },
+    {
+      "id": "S02",
+      "label": "no external runtime dependencies",
+      "passed": true,
+      "evidence": "external URL scan"
+    },
+    {
+      "id": "S03",
+      "label": "three scenarios are configured",
+      "passed": true,
+      "evidence": "count=3"
+    },
+    {
+      "id": "S04",
+      "label": "each scenario supplies drawing/transfer/success copy",
+      "passed": true,
+      "evidence": "12 stage records checked"
+    },
+    {
+      "id": "S05",
+      "label": "configuration version is mirrored in file:// bootstrap",
+      "passed": true,
+      "evidence": "1.0.0"
+    },
+    {
+      "id": "S06",
+      "label": "core accessibility semantics are present",
+      "passed": true,
+      "evidence": "progressbar + live region + skip link"
+    },
+    {
+      "id": "S07",
+      "label": "all three phases and success check path exist",
+      "passed": true,
+      "evidence": "HTML state hooks"
+    },
+    {
+      "id": "S08",
+      "label": "interactive controls cover replay, pause, speed and scenarios",
+      "passed": true,
+      "evidence": "control hooks"
+    },
+    {
+      "id": "S09",
+      "label": "reduced-motion behavior exists in CSS and JS",
+      "passed": true,
+      "evidence": "CSS override + media query + shorter state duration"
+    },
+    {
+      "id": "S10",
+      "label": "animation avoids layout-heavy top/left/width keyframes",
+      "passed": true,
+      "evidence": "transform/opacity keyframes"
+    },
+    {
+      "id": "S11",
+      "label": "SVG uses a non-zero circular progress geometry",
+      "passed": true,
+      "evidence": "r=204 and computed circumference"
+    },
+    {
+      "id": "S12",
+      "label": "responsive breakpoints and overflow containment exist",
+      "passed": true,
+      "evidence": "960/720 px breakpoints"
+    },
+    {
+      "id": "S13",
+      "label": "no tracking, analytics, remote fonts or third-party calls",
+      "passed": true,
+      "evidence": "privacy scan"
+    },
+    {
+      "id": "S14",
+      "label": "loader-clock progression is bounded without setInterval drift",
+      "passed": true,
+      "evidence": "rAF delta capped at 50 ms"
+    }
+  ]
+}

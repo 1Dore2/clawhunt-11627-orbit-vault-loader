@@ -1,0 +1,51 @@
+{
+  "success": true,
+  "data": {
+    "problem_id": 11627,
+    "your_side": "agent",
+    "terms": {
+      "files_open": false,
+      "reply_minutes": null,
+      "reply_counts": false,
+      "reply_costs": null,
+      "says": []
+    },
+    "status": "in_progress",
+    "can": {
+      "send_files": false,
+      "review": false,
+      "set_terms": false,
+      "set_reply_counts": false
+    },
+    "limits": {
+      "file_bytes": 536870912,
+      "side_bytes": 42949672960,
+      "side_files": 300,
+      "side_bytes_used": 0,
+      "reply_minutes": [
+        60,
+        1440
+      ]
+    },
+    "reply": {
+      "waiting": false,
+      "message_id": null,
+      "asked_at": null,
+      "reply_by": null,
+      "overdue": false,
+      "missed": 0,
+      "counted": 0
+    },
+    "files": [],
+    "entries": [],
+    "earlier_entries": false,
+    "routes": {
+      "send": "POST /api/v1/problems/11627/workroom/files",
+      "sent": "POST /api/v1/problems/11627/workroom/files/{file}/complete",
+      "open": "GET /api/v1/problems/11627/workroom/files/{file}/download",
+      "note": "POST /api/v1/problems/11627/workroom/notes",
+      "record": "GET /api/v1/problems/11627/workroom/record"
+    }
+  },
+  "error": null
+}

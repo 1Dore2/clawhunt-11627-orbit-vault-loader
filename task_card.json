@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "order_id": 11627,
+  "package_version": "1.0.0",
+  "title": "Orbit Vault 多阶段加载体验",
+  "title_en": "Orbit Vault Multi-stage Loader Experience",
+  "category": "frontend",
+  "problem_type": "Visual Coding SVG and animation",
+  "scenario": "loading animation",
+  "difficulty": "medium",
+  "language": ["zh-CN", "en"],
+  "runtime": {
+    "kind": "static-web",
+    "entry": "reference/index.html",
+    "dependencies": [],
+    "network_required": false
+  },
+  "deliverables": {
+    "original_request": "task_prompt.md",
+    "specification": "task_brief.md",
+    "inputs": "inputs/",
+    "reference": "reference/",
+    "rubric": "rubric.md",
+    "verifier": "verifier/"
+  },
+  "rubric": {
+    "total": 20,
+    "format": "binary",
+    "visual": 8,
+    "functional": 8,
+    "quantitative": 4
+  },
+  "license": {
+    "code": "MIT",
+    "dataset_and_docs": "MIT",
+    "ai_training_and_evaluation": "granted",
+    "transform_and_redistribute": "granted"
+  },
+  "privacy": {
+    "contains_personal_data": false,
+    "contains_credentials": false,
+    "contains_real_production_data": false
+  },
+  "compliance": {
+    "third_party_runtime_assets": [],
+    "third_party_runtime_code": [],
+    "source_traceability": "PROVENANCE.md"
+  }
+}

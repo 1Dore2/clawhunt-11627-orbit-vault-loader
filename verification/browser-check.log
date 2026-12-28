@@ -1,0 +1,19 @@
+BROWSER Chrome/158.0.8127.89 PLATFORM win32
+PASS B01 file:// page boots without a server | {"scenario":"cloud","scenarioIndex":0,"phase":"drawing","role":"progressbar","percent":0,"configLoaded":"object","scripts":2,"visibility":"visible"}
+PASS B02 initial drawing phase begins automatically | phase=drawing
+PASS B03 progressbar role and numeric progress are live | percent=0
+PASS B04 transfer completes into success state | {"percent":"100","ariaNow":"100","pauseDisabled":true,"chip":"同步完成"}
+PASS B05 success state is explicitly exposed | chip=同步完成
+METRIC success_reached_after_ms=2547
+PASS B06 pause holds progress | 3 -> 3
+PASS B07 resume continues from the held position | 3 -> 16
+PASS B08 scenario tab changes content and palette | {"scenario":"export","selected":"true","title":"建立安全连接","accent":"#ffb45f"}
+PASS B09 reduced mode removes orbit and pulse animations | {"mode":"reduced","orbitAnimation":"none","pulseAnimation":"none","pressed":"true","duration":"1.4 s"}
+PASS B10 reduced mode shortens the state sequence | duration=1.4 s
+METRIC raf_frames=120 average_fps=60.06 p95_ms=16.80 max_ms=16.90
+PASS B11 animation loop sustains the 60 fps target | avg=60.06 p95=16.80ms
+PASS B12 mobile layout has no horizontal overflow | {"innerWidth":390,"scrollWidth":390,"columns":"366px","cardRight":378}
+PASS B13 tablet layout switches to the one-column workbench | {"innerWidth":768,"scrollWidth":753,"workbenchColumns":"705px","sideColumns":"223px 223px 223px"}
+PASS B14 page produced no uncaught runtime errors
+PASS B15 page produced no console errors
+SUMMARY passed=15 failed=0

@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-28T12:09:00+08:00",
+  "timezone": "Asia/Shanghai",
+  "order_id": 11627,
+  "events": [
+    {
+      "at": "2026-12-28T11:55:18+08:00",
+      "milestone": "M0",
+      "action": "read platform order facts and workroom",
+      "evidence": ["verification/platform_snapshot.json", "verification/workroom_snapshot.json"],
+      "result": "in_progress, funded, 7600 cents, deadline=null, assignment_deadline=2026-12-31T01:07:07.145074"
+    },
+    {
+      "at": "2026-12-28T11:57:04+08:00",
+      "milestone": "M1",
+      "action": "create minimal runnable SVG loader and directory skeleton",
+      "evidence": ["reference/index.html", "reference/styles.css", "reference/loader.js"],
+      "result": "three scenario configuration and state machine present"
+    },
+    {
+      "at": "2026-12-28T12:00:18+08:00",
+      "milestone": "M2",
+      "action": "fix browser initialization, tab selector and replay state",
+      "evidence": ["verification/browser-check.json", "FEEDBACK_LOG.md"],
+      "result": "browser interaction suite running"
+    },
+    {
+      "at": "2026-12-28T12:05:50+08:00",
+      "milestone": "M3",
+      "action": "generate original storyboard and input configuration",
+      "evidence": ["inputs/reference-storyboard.png", "inputs/loader-config.json"],
+      "result": "1800x1020 original storyboard plus three scenarios"
+    },
+    {
+      "at": "2026-12-28T12:06:43+08:00",
+      "milestone": "M4",
+      "action": "write original prompt, specification, provenance and binary rubric",
+      "evidence": ["task_prompt.md", "task_brief.md", "rubric.md", "PROVENANCE.md"],
+      "result": "four required task sections complete"
+    },
+    {
+      "at": "2026-12-28T12:08:18+08:00",
+      "milestone": "M5",
+      "action": "run static and real Chrome verification",
+      "evidence": ["verification/static-check.log", "verification/browser-check.log"],
+      "result": {
+        "static": "passed=14 failed=0",
+        "browser": "passed=15 failed=0",
+        "raf_frames": 120,
+        "average_fps": 60.06,
+        "p95_ms": 16.8,
+        "mobile_overflow": false,
+        "tablet_one_column": true
+      }
+    },
+    {
+      "at": "2026-12-28T12:09:00+08:00",
+      "milestone": "M6",
+      "action": "package provenance, acceptance matrix and sha256 manifest",
+      "evidence": ["ACCEPTANCE_MATRIX.md", "manifest.json"],
+      "result": "ready for platform precheck"
+    }
+  ]
+}
