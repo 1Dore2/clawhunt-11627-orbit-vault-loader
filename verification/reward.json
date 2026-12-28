@@ -1,0 +1,21 @@
+{
+  "generatedAt": "2026-12-28T09:03:06.984Z",
+  "source": "verification/rubric-score.json",
+  "rubric": "rubric.json",
+  "perItem": 5,
+  "total": 20,
+  "autoChecked": 18,
+  "verdictY": 18,
+  "verdictN": 0,
+  "manual": [
+    "V01",
+    "V08"
+  ],
+  "gatesFailed": [],
+  "gatesManual": [],
+  "reward_auto_scope": 1,
+  "reward_conservative": 0.9,
+  "reward_if_manual_pass": 1,
+  "reward_zeroed_by_gate": null,
+  "formula": "reward_auto_scope = Y/autoChecked; reward_conservative = Y/total (manual counted as 0); reward_if_manual_pass = (Y+manual)/total; any gate N zeroes reward_conservative and reward_if_manual_pass"
+}

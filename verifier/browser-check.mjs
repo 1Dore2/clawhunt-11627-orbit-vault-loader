@@ -355,6 +355,25 @@ try {
   })()`);
   assert("B18", "keyboard arrows move scenario selection", keyboard.selected.join(",") === "false,true,false" && keyboard.focused === "export", JSON.stringify(keyboard));
 
+  const monotonic = await evaluate(client, `new Promise((resolve) => {
+    document.querySelector('[data-speed="1"]').click();
+    document.querySelector('#replayButton').click();
+    const samples = [];
+    const timer = setInterval(() => {
+      samples.push(Number(document.querySelector('#progressValue').textContent));
+      if (samples.length >= 30) {
+        clearInterval(timer);
+        resolve({
+          min: Math.min(...samples),
+          max: Math.max(...samples),
+          monotonic: samples.every((value, index) => index === 0 || value >= samples[index - 1]),
+          first: samples.slice(0, 5)
+        });
+      }
+    }, 100);
+  })`);
+  assert("B19", "progress is monotonic during a single run", monotonic.monotonic && monotonic.max > monotonic.min, JSON.stringify(monotonic));
+
   assert("B14", "page produced no uncaught runtime errors", pageErrors.length === 0, pageErrors.join("; "));
   assert("B15", "page produced no console errors", consoleErrors.length === 0, consoleErrors.join("; "));
   log(`SUMMARY passed=${checks.length} failed=0`);

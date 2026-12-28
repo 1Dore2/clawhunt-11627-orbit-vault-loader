@@ -78,6 +78,15 @@ check("S14", "loader-clock progression is bounded without setInterval drift",
   "rAF delta capped at 50 ms"
 );
 
+const tokens = JSON.parse(read("design-tokens.json"));
+const tokenColors = Object.entries(tokens.color ?? {});
+const escapeRe = (value) => value.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+const colorTokensMatch = tokenColors.length >= 10 && tokenColors.every(([name, value]) => new RegExp(`--${name}:\\s*${escapeRe(value)};`).test(css));
+const scenarioAccentsMatch = config.scenarios.every((item) => tokens.scenarioAccent?.[item.id] === item.accent);
+check("S15", "design tokens match CSS custom properties and scenario accents",
+  colorTokensMatch && scenarioAccentsMatch && tokens.motion?.baseDurationMs === config.baseDurationMs && tokens.motion?.phaseBounds?.transfer === config.phaseBounds.transfer,
+  `${tokenColors.length} color tokens, ${config.scenarios.length} scenario accents`);
+
 const failed = results.filter((item) => !item.passed);
 const output = {
   generatedAt: new Date().toISOString(),

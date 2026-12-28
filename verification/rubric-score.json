@@ -1,16 +1,15 @@
 {
-  "generatedAt": "2026-12-28T05:51:35.318Z",
+  "generatedAt": "2026-12-28T09:03:06.800Z",
   "rubric": "rubric.json",
   "total": 20,
-  "autoChecked": 17,
+  "autoChecked": 18,
   "manual": [
     "V01",
-    "V05",
     "V08"
   ],
-  "verdictY": 17,
+  "verdictY": 18,
   "verdictN": [],
-  "autoScore": 85,
+  "autoScore": 90,
   "gatesFailed": [],
   "autoPassed": true,
   "items": [
@@ -98,11 +97,16 @@
       "layer": "visual",
       "gate": false,
       "title": "动效克制且连续",
-      "method": "manual+screenshot",
-      "verdict": "manual",
+      "method": "auto+screenshot",
+      "verdict": "Y",
       "failed": [],
       "missing": [],
-      "evidence": []
+      "evidence": [
+        {
+          "id": "B19",
+          "passed": true
+        }
+      ]
     },
     {
       "id": "V06",

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-28T05:51:17.850Z",
+  "generatedAt": "2026-12-28T09:02:45.853Z",
   "node": "v24.19.0",
-  "passed": 14,
+  "passed": 15,
   "failed": 0,
   "results": [
     {
@@ -87,6 +87,12 @@
       "label": "loader-clock progression is bounded without setInterval drift",
       "passed": true,
       "evidence": "rAF delta capped at 50 ms"
+    },
+    {
+      "id": "S15",
+      "label": "design tokens match CSS custom properties and scenario accents",
+      "passed": true,
+      "evidence": "12 color tokens, 3 scenario accents"
     }
   ]
 }

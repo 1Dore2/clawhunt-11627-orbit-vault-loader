@@ -34,7 +34,7 @@ node verifier\run-all.mjs
 ALL CHECKS PASSED
 ```
 
-`run-all.mjs` 依次执行 `static-check.mjs`（14 项）、`browser-check.mjs`（18 项）、`rubric-score.mjs`（把 20 项 rubric 映射到 S/B 证据，输出 `verification/rubric-score.json/.log`）。
+`run-all.mjs` 依次执行 `static-check.mjs`（15 项）、`browser-check.mjs`（19 项）、`rubric-score.mjs`（20 项 rubric → S/B 证据，输出 `verification/rubric-score.json/.log`）、`reward.mjs`（把 rubric 结果压成 0–1 奖励标量，输出 `verification/reward.json/.log`）。设计令牌在 `design-tokens.json`。
 
 本次参考环境实测记录在 `verification/`，不要把其他浏览器上的推断当作本机实测。
 

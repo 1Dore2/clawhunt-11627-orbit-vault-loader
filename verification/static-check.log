@@ -12,4 +12,5 @@ PASS S11 SVG uses a non-zero circular progress geometry | r=204 and computed cir
 PASS S12 responsive breakpoints and overflow containment exist | 960/720 px breakpoints
 PASS S13 no tracking, analytics, remote fonts or third-party calls | privacy scan
 PASS S14 loader-clock progression is bounded without setInterval drift | rAF delta capped at 50 ms
-SUMMARY passed=14 failed=0
+PASS S15 design tokens match CSS custom properties and scenario accents | 12 color tokens, 3 scenario accents
+SUMMARY passed=15 failed=0

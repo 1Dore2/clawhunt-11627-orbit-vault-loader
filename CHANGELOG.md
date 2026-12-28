@@ -2,6 +2,16 @@
 
 本包遵循简化的语义版本号。日期使用本地任务日期。
 
+## 1.2.0 — 2026-12-28
+
+### Added
+
+- `design-tokens.json`：从 `reference/styles.css` 与 `inputs/loader-config.json` 提取的设计令牌（颜色、字体、字号、圆角、动效时长与缓动、断点、场景强调色）。
+- 静态检查 S15：核对 design tokens 与 CSS 自定义属性、场景强调色、时长配置一致（共 15 项）。
+- 浏览器检查 B19：一次完整运行中进度单调非降（共 19 项）。
+- `verifier/reward.mjs`：由 `rubric-score.json` 计算 RL 奖励标量（`reward_auto_scope` / `reward_conservative` / `reward_if_manual_pass`），Gate 失败归零，输出 `verification/reward.json/.log`。
+- V05 改为自动项（证据 B19）。
+
 ## 1.1.0 — 2026-12-28
 
 ### Added

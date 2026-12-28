@@ -34,7 +34,7 @@ entries.sort((a, b) => a.path.localeCompare(b.path, "en"));
 const manifest = {
   schema_version: "1.0",
   order_id: 11627,
-  package_version: "1.0.0",
+  package_version: "1.2.0",
   generated_at: new Date().toISOString(),
   algorithm: "SHA-256",
   note: "manifest.json cannot contain its own digest; every other delivered file is listed.",

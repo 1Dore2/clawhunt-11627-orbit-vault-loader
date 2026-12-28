@@ -1,0 +1,1 @@
+REWARD conservative=0.9 auto_scope=1 if_manual_pass=1 auto=18/20 manual=V01,V08 gate_failed=none

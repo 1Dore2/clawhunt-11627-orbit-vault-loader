@@ -59,8 +59,10 @@
       "layer": "visual",
       "gate": false,
       "title": "动效克制且连续",
-      "method": "manual+screenshot",
-      "evidence": []
+      "method": "auto+screenshot",
+      "evidence": [
+        "B19"
+      ]
     },
     {
       "id": "V06",
