@@ -1,0 +1,419 @@
+{
+  "generatedAt": "2026-12-28T05:51:35.318Z",
+  "rubric": "rubric.json",
+  "total": 20,
+  "autoChecked": 17,
+  "manual": [
+    "V01",
+    "V05",
+    "V08"
+  ],
+  "verdictY": 17,
+  "verdictN": [],
+  "autoScore": 85,
+  "gatesFailed": [],
+  "autoPassed": true,
+  "items": [
+    {
+      "id": "V01",
+      "layer": "visual",
+      "gate": false,
+      "title": "品牌与信息层级",
+      "method": "manual",
+      "verdict": "manual",
+      "failed": [],
+      "missing": [],
+      "evidence": []
+    },
+    {
+      "id": "V02",
+      "layer": "visual",
+      "gate": false,
+      "title": "圆形加载器结构完整",
+      "method": "manual+screenshot",
+      "verdict": "Y",
+      "failed": [],
+      "missing": [],
+      "evidence": [
+        {
+          "id": "S11",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "V03",
+      "layer": "visual",
+      "gate": true,
+      "title": "三个阶段可区分",
+      "method": "auto+screenshot",
+      "verdict": "Y",
+      "failed": [],
+      "missing": [],
+      "evidence": [
+        {
+          "id": "S07",
+          "passed": true
+        },
+        {
+          "id": "B02",
+          "passed": true
+        },
+        {
+          "id": "B04",
+          "passed": true
+        },
+        {
+          "id": "B05",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "V04",
+      "layer": "visual",
+      "gate": false,
+      "title": "三场景联动",
+      "method": "auto",
+      "verdict": "Y",
+      "failed": [],
+      "missing": [],
+      "evidence": [
+        {
+          "id": "S03",
+          "passed": true
+        },
+        {
+          "id": "S04",
+          "passed": true
+        },
+        {
+          "id": "B08",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "V05",
+      "layer": "visual",
+      "gate": false,
+      "title": "动效克制且连续",
+      "method": "manual+screenshot",
+      "verdict": "manual",
+      "failed": [],
+      "missing": [],
+      "evidence": []
+    },
+    {
+      "id": "V06",
+      "layer": "visual",
+      "gate": false,
+      "title": "响应式不裁切",
+      "method": "auto",
+      "verdict": "Y",
+      "failed": [],
+      "missing": [],
+      "evidence": [
+        {
+          "id": "S12",
+          "passed": true
+        },
+        {
+          "id": "B12",
+          "passed": true
+        },
+        {
+          "id": "B13",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "V07",
+      "layer": "visual",
+      "gate": false,
+      "title": "完成态清晰",
+      "method": "auto+screenshot",
+      "verdict": "Y",
+      "failed": [],
+      "missing": [],
+      "evidence": [
+        {
+          "id": "B04",
+          "passed": true
+        },
+        {
+          "id": "B05",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "V08",
+      "layer": "visual",
+      "gate": false,
+      "title": "界面完成度",
+      "method": "manual+screenshot",
+      "verdict": "manual",
+      "failed": [],
+      "missing": [],
+      "evidence": []
+    },
+    {
+      "id": "F01",
+      "layer": "code",
+      "gate": true,
+      "title": "直接打开可运行",
+      "method": "auto",
+      "verdict": "Y",
+      "failed": [],
+      "missing": [],
+      "evidence": [
+        {
+          "id": "S01",
+          "passed": true
+        },
+        {
+          "id": "B01",
+          "passed": true
+        },
+        {
+          "id": "B14",
+          "passed": true
+        },
+        {
+          "id": "B15",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "F02",
+      "layer": "code",
+      "gate": false,
+      "title": "自动完成三阶段",
+      "method": "auto",
+      "verdict": "Y",
+      "failed": [],
+      "missing": [],
+      "evidence": [
+        {
+          "id": "S07",
+          "passed": true
+        },
+        {
+          "id": "B02",
+          "passed": true
+        },
+        {
+          "id": "B04",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "F03",
+      "layer": "code",
+      "gate": false,
+      "title": "重播",
+      "method": "auto",
+      "verdict": "Y",
+      "failed": [],
+      "missing": [],
+      "evidence": [
+        {
+          "id": "B16",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "F04",
+      "layer": "code",
+      "gate": false,
+      "title": "暂停与继续",
+      "method": "auto",
+      "verdict": "Y",
+      "failed": [],
+      "missing": [],
+      "evidence": [
+        {
+          "id": "B06",
+          "passed": true
+        },
+        {
+          "id": "B07",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "F05",
+      "layer": "code",
+      "gate": false,
+      "title": "三档速度",
+      "method": "auto",
+      "verdict": "Y",
+      "failed": [],
+      "missing": [],
+      "evidence": [
+        {
+          "id": "B17",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "F06",
+      "layer": "code",
+      "gate": false,
+      "title": "场景切换与键盘",
+      "method": "auto",
+      "verdict": "Y",
+      "failed": [],
+      "missing": [],
+      "evidence": [
+        {
+          "id": "B08",
+          "passed": true
+        },
+        {
+          "id": "B18",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "F07",
+      "layer": "code",
+      "gate": false,
+      "title": "减少动效",
+      "method": "auto",
+      "verdict": "Y",
+      "failed": [],
+      "missing": [],
+      "evidence": [
+        {
+          "id": "S09",
+          "passed": true
+        },
+        {
+          "id": "B09",
+          "passed": true
+        },
+        {
+          "id": "B10",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "F08",
+      "layer": "code",
+      "gate": false,
+      "title": "语义与播报",
+      "method": "auto",
+      "verdict": "Y",
+      "failed": [],
+      "missing": [],
+      "evidence": [
+        {
+          "id": "S06",
+          "passed": true
+        },
+        {
+          "id": "B03",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "Q01",
+      "layer": "code",
+      "gate": true,
+      "title": "目标 60fps",
+      "method": "auto",
+      "verdict": "Y",
+      "failed": [],
+      "missing": [],
+      "evidence": [
+        {
+          "id": "B11",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "Q02",
+      "layer": "code",
+      "gate": false,
+      "title": "时长与进度范围",
+      "method": "auto",
+      "verdict": "Y",
+      "failed": [],
+      "missing": [],
+      "evidence": [
+        {
+          "id": "S14",
+          "passed": true
+        },
+        {
+          "id": "B04",
+          "passed": true
+        },
+        {
+          "id": "B17",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "Q03",
+      "layer": "code",
+      "gate": false,
+      "title": "零外部运行依赖",
+      "method": "auto",
+      "verdict": "Y",
+      "failed": [],
+      "missing": [],
+      "evidence": [
+        {
+          "id": "S02",
+          "passed": true
+        },
+        {
+          "id": "S13",
+          "passed": true
+        }
+      ]
+    },
+    {
+      "id": "Q04",
+      "layer": "code",
+      "gate": false,
+      "title": "运行稳定性与数据完整",
+      "method": "auto",
+      "verdict": "Y",
+      "failed": [],
+      "missing": [],
+      "evidence": [
+        {
+          "id": "S03",
+          "passed": true
+        },
+        {
+          "id": "S04",
+          "passed": true
+        },
+        {
+          "id": "B14",
+          "passed": true
+        },
+        {
+          "id": "B15",
+          "passed": true
+        }
+      ]
+    }
+  ]
+}

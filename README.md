@@ -26,13 +26,15 @@ Set-Location <解压后的 11627 目录>
 node verifier\run-all.mjs
 ```
 
-脚本先跑静态结构检查，再用本机 Chrome 专用 profile `G:\ChromeDebug` + CDP `9222` 执行真实 DOM、交互、可访问性、移动端与 120 帧性能检查。若 9222 尚未启动，脚本会以无头模式启动该专用 profile；不会修改网络配置。
+脚本先跑静态结构检查，再用本机 Chrome（临时 profile，可用 `CHROME_PROFILE` 覆盖）+ CDP `9222` 执行真实 DOM、交互、可访问性、移动端与 120 帧性能检查。若 9222 尚未启动，脚本会以无头模式启动该临时 profile；不会修改网络配置。
 
 预期末行：
 
 ```text
 ALL CHECKS PASSED
 ```
+
+`run-all.mjs` 依次执行 `static-check.mjs`（14 项）、`browser-check.mjs`（18 项）、`rubric-score.mjs`（把 20 项 rubric 映射到 S/B 证据，输出 `verification/rubric-score.json/.log`）。
 
 本次参考环境实测记录在 `verification/`，不要把其他浏览器上的推断当作本机实测。
 

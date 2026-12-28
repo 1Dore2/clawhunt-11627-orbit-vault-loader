@@ -45,3 +45,11 @@
 ## 参考实现的当前判定
 
 参考包目标为 **20 / 20**。自动证据见 `verification/static-check.*`、`verification/browser-check.*`；视觉项 V01–V08 的证据为两张真实 Chrome 截图与浏览器断言。未在 Firefox/Safari 实机重复，不把跨浏览器兼容推断写成已测结论。
+
+
+## 分层与机器可读镜像
+
+- **代码层（code）**：`F01–F08` + `Q01–Q04`，共 12 项，全部可由脚本判定。
+- **视觉层（visual）**：`V01–V08`，共 8 项，部分可自动断言，其余人工看截图判定。
+- `rubric.json` 给出 20 项的结构化镜像：`id / layer / gate / title / method / evidence`；`evidence` 里是 `static-check.json` 的 `S*` 与 `browser-check.json` 的 `B*` 编号。
+- `node verifier/rubric-score.mjs` 读取两份检查 JSON，逐项给出 `Y / N / manual`，写入 `verification/rubric-score.json` 与 `.log`。任何自动项失败（或 Gate 失败）即非零退出。

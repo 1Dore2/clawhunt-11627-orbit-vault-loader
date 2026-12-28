@@ -2,6 +2,21 @@
 
 本包遵循简化的语义版本号。日期使用本地任务日期。
 
+## 1.1.0 — 2026-12-28
+
+### Added
+
+- `rubric.json`：20 项 rubric 的机器可读镜像（id / layer / gate / title / method / evidence）。
+- `verifier/rubric-score.mjs`：读 `static-check.json` + `browser-check.json` 逐项判定 Y/N/manual，输出 `verification/rubric-score.json/.log`，自动项或 Gate 失败即非零退出。
+- 浏览器检查新增 B16（重播归零）、B17（三档速度与互斥）、B18（场景 tab 方向键），共 18 项。
+- rubric 增加「代码层 / 视觉层」分层说明。
+
+### Changed
+
+- `browser-check.mjs` 默认 Chrome profile 改为系统临时目录（`CHROME_PROFILE` 可覆盖），文档不再出现本机私有路径 `G:\ChromeDebug`。
+- `build-manifest.mjs` 跳过 `.git` / `node_modules`。
+- 包版本 1.0.0 → 1.1.0。
+
 ## 1.0.0 — 2026-12-28
 
 ### Added

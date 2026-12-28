@@ -15,9 +15,13 @@ node verifier/run-all.mjs
 - `verification/static-check.json`
 - `verification/static-check.log`
 
+### `rubric-score.mjs`
+
+读 `rubric.json` + `verification/static-check.json` + `verification/browser-check.json`，输出逐项 `Y / N / manual` 与 Gate 结论到 `verification/rubric-score.json/.log`。
+
 ### `browser-check.mjs`
 
-优先连接 `http://127.0.0.1:9222`；若没有端点，则用 `G:\ChromeDebug` profile 启动无头 Chrome。使用 Node 内置 `fetch`/`WebSocket` 实现最小 CDP 客户端，不安装 npm 包。
+优先连接 `http://127.0.0.1:9222`；若没有端点，则用临时 profile（`CHROME_PROFILE` 可覆盖）启动无头 Chrome。使用 Node 内置 `fetch`/`WebSocket` 实现最小 CDP 客户端，不安装 npm 包。
 
 覆盖：
 
@@ -43,7 +47,7 @@ node verifier/run-all.mjs
 ```powershell
 $env:CHROME_CDP="http://127.0.0.1:9222"
 $env:CHROME_PATH="C:\Program Files\Google\Chrome\Application\chrome.exe"
-$env:CHROME_PROFILE="G:\ChromeDebug"
+$env:CHROME_PROFILE="$env:TEMP\orbit-loader-cdp-profile"
 node verifier\browser-check.mjs
 ```
 

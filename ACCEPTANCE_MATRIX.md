@@ -36,7 +36,8 @@
 | 证据组 | 覆盖 | 真实结果文件 |
 |---|---|---|
 | 静态 14 项 | 结构、配置、依赖、语义、性能实现约束 | `verification/static-check.json/.log` |
-| Chrome 交互 15 项 | file://、状态机、交互、场景、reduced、FPS、移动/平板、异常 | `verification/browser-check.json/.log` |
+| Chrome 交互 18 项 | file://、状态机、交互、场景、reduced、FPS、移动/平板、重播/速度/键盘、异常 | `verification/browser-check.json/.log` |
+| Rubric 计分 | 20 项逐条 Y/N/manual + Gate 结论 | `verification/rubric-score.json/.log`、`rubric.json` |
 | 视觉证据 | 桌面 transfer 帧、移动 success=100 帧 | `verification/*.png` |
 | 平台事实 | 订单状态、托管、截止时间、工作间 | `verification/platform_snapshot.json`、`workroom_snapshot.json` |
 

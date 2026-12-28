@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "order_id": 11627,
-  "package_version": "1.0.0",
+  "package_version": "1.1.0",
   "title": "Orbit Vault 多阶段加载体验",
   "title_en": "Orbit Vault Multi-stage Loader Experience",
   "category": "frontend",

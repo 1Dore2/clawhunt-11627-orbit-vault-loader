@@ -10,7 +10,7 @@
 | 主技术 | HTML / CSS / inline SVG / vanilla JavaScript |
 | 运行时依赖 | 0 |
 | 参考任务时长 | 未以主观猜测填报；需完成 3 阶段状态机、3 场景、交互、a11y、响应式和验证 |
-| 包版本 | 1.0.0 |
+| 包版本 | 1.1.0 |
 | 许可 | MIT + explicit AI training/evaluation grant |
 
 ## 给答题者的一句话

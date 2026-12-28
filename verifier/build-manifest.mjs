@@ -13,6 +13,7 @@ function walk(directory) {
   for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
     const absolute = path.join(directory, entry.name);
     if (entry.isDirectory()) {
+      if (entry.name === ".git" || entry.name === "node_modules") continue;
       walk(absolute);
       continue;
     }

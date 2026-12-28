@@ -11,3 +11,4 @@
 - 2026-12-28 12:06 | M4 题面与 rubric | 写入 v1→v3 委托、完整状态机规格与 20 项视觉/功能/定量二元 rubric。 | `task_prompt.md`、`task_brief.md`、`rubric.md`
 - 2026-12-28 12:08 | M5 真实验收 | Chrome 158 实测：静态 14/14、浏览器 15/15；120 帧平均 60.06fps、P95 16.80ms；390px/768px 无溢出；无异常/console error。 | `verification/static-check.log`、`verification/browser-check.log`
 - 2026-12-28 12:09 | M6 证据与打包 | 完成授权/来源/数据表/验收矩阵；生成全文件 SHA-256、做最终清洁检查并准备平台预检。 | `manifest.json`、`ACCEPTANCE_MATRIX.md`
+- 2026-12-28 | v1.1.0 数据包升级 | 新增 rubric.json 机器可读 rubric、rubric-score.mjs 自动计分、B16–B18 浏览器检查；清除本机路径。 | `rubric.json`、`verifier/rubric-score.mjs`、`verification/rubric-score.json`

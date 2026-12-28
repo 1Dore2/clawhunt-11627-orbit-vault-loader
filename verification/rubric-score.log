@@ -1,0 +1,22 @@
+RUBRIC total=20 auto_checked=17 auto_Y=17 auto_N=0 manual=3
+V01 manual [visual] 品牌与信息层级
+V02 Y [visual] 圆形加载器结构完整
+V03 Y [visual,gate] 三个阶段可区分
+V04 Y [visual] 三场景联动
+V05 manual [visual] 动效克制且连续
+V06 Y [visual] 响应式不裁切
+V07 Y [visual] 完成态清晰
+V08 manual [visual] 界面完成度
+F01 Y [code,gate] 直接打开可运行
+F02 Y [code] 自动完成三阶段
+F03 Y [code] 重播
+F04 Y [code] 暂停与继续
+F05 Y [code] 三档速度
+F06 Y [code] 场景切换与键盘
+F07 Y [code] 减少动效
+F08 Y [code] 语义与播报
+Q01 Y [code,gate] 目标 60fps
+Q02 Y [code] 时长与进度范围
+Q03 Y [code] 零外部运行依赖
+Q04 Y [code] 运行稳定性与数据完整
+MANUAL_ITEMS V01,V05,V08 (需截图/人工确认)

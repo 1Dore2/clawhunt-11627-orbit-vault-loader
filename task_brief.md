@@ -127,7 +127,7 @@
 
 - Windows PowerShell / Node.js v24.19.0
 - Python 3.12.10
-- Chrome 158.0.8127.89，专用 profile `G:\ChromeDebug`，CDP `9222`
+- Chrome 158.0.8127.89，临时 profile（可用 `CHROME_PROFILE` 覆盖），CDP `9222`
 - 依赖为零；验证脚本仅使用 Node 标准库和 Chrome DevTools Protocol
 
 其他现代 Chromium / Firefox / Safari 应支持所用 Web API；本包实测结论只覆盖上面记录的 Chrome 环境，不能把未运行过的浏览器列成已实测。

@@ -1,4 +1,5 @@
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
 import process from "node:process";
 import { spawn } from "node:child_process";
@@ -11,7 +12,7 @@ fs.mkdirSync(verificationDir, { recursive: true });
 
 const cdpBase = process.env.CHROME_CDP ?? "http://127.0.0.1:9222";
 const chromePath = process.env.CHROME_PATH ?? "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe";
-const profilePath = process.env.CHROME_PROFILE ?? "G:\\ChromeDebug";
+const profilePath = process.env.CHROME_PROFILE ?? path.join(os.tmpdir(), "orbit-loader-cdp-profile");
 const targetUrl = pathToFileURL(path.join(root, "reference/index.html")).href;
 const runUrl = `${targetUrl}?verifier=${Date.now()}`;
 const logs = [];
@@ -315,6 +316,44 @@ try {
     sideColumns: getComputedStyle(document.querySelector('.side-panel')).gridTemplateColumns
   })`);
   assert("B13", "tablet layout switches to the one-column workbench", tablet.scrollWidth <= tablet.innerWidth + 1 && tablet.workbenchColumns.split(" ").length === 1, JSON.stringify(tablet));
+
+  await client.send("Emulation.setDeviceMetricsOverride", {
+    width: 1440,
+    height: 1000,
+    deviceScaleFactor: 1,
+    mobile: false
+  });
+  await evaluate(client, `document.querySelector('#replayButton').click()`);
+  await sleep(120);
+  const replayState = await evaluate(client, `({
+    percent: Number(document.querySelector('#progressValue').textContent),
+    phase: document.querySelector('#loader-card').dataset.phase,
+    pauseDisabled: document.querySelector('#pauseButton').disabled
+  })`);
+  assert("B16", "replay restarts the sequence from the beginning", replayState.percent <= 25 && replayState.phase !== "success" && replayState.pauseDisabled === false, JSON.stringify(replayState));
+
+  const speedStates = {};
+  for (const rate of ["0.5", "1", "2"]) {
+    await evaluate(client, `document.querySelector('[data-speed="${rate}"]').click()`);
+    speedStates[rate] = await evaluate(client, `({
+      fact: document.querySelector('#durationFact').textContent,
+      pressed: [...document.querySelectorAll('[data-speed]')].filter((b) => b.getAttribute('aria-pressed') === 'true').length,
+      active: document.querySelector('[data-speed="${rate}"]').getAttribute('aria-pressed')
+    })`);
+  }
+  assert("B17", "speed control exposes three exclusive rates", speedStates["0.5"].fact === "10.4 s" && speedStates["1"].fact === "5.2 s" && speedStates["2"].fact === "2.6 s" && speedStates["0.5"].pressed === 1 && speedStates["1"].pressed === 1 && speedStates["2"].pressed === 1 && speedStates["2"].active === "true", JSON.stringify(speedStates));
+
+  const keyboard = await evaluate(client, `(() => {
+    document.querySelector('[data-scenario="cloud"]').click();
+    const first = document.querySelector('[data-scenario="cloud"]');
+    first.focus();
+    first.dispatchEvent(new KeyboardEvent('keydown', { key: 'ArrowRight', bubbles: true }));
+    return {
+      selected: [...document.querySelectorAll('[role="tab"][data-scenario]')].map((b) => b.getAttribute('aria-selected')),
+      focused: document.activeElement?.dataset?.scenario ?? null
+    };
+  })()`);
+  assert("B18", "keyboard arrows move scenario selection", keyboard.selected.join(",") === "false,true,false" && keyboard.focused === "export", JSON.stringify(keyboard));
 
   assert("B14", "page produced no uncaught runtime errors", pageErrors.length === 0, pageErrors.join("; "));
   assert("B15", "page produced no console errors", consoleErrors.length === 0, consoleErrors.join("; "));

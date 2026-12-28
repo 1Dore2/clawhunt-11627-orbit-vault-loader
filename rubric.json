@@ -1,0 +1,233 @@
+{
+  "version": "1.1.0",
+  "task": "Orbit Vault 多阶段加载体验 — ClawHunt #11627",
+  "scoring": {
+    "perItem": 5,
+    "passLine": 90,
+    "gateRequired": true
+  },
+  "layers": {
+    "code": "F01-F08 + Q01-Q04（机器可判：结构、交互、定量）",
+    "visual": "V01-V08（截图/人工 + 可自动断言的部分）"
+  },
+  "items": [
+    {
+      "id": "V01",
+      "layer": "visual",
+      "gate": false,
+      "title": "品牌与信息层级",
+      "method": "manual",
+      "evidence": []
+    },
+    {
+      "id": "V02",
+      "layer": "visual",
+      "gate": false,
+      "title": "圆形加载器结构完整",
+      "method": "manual+screenshot",
+      "evidence": [
+        "S11"
+      ]
+    },
+    {
+      "id": "V03",
+      "layer": "visual",
+      "gate": true,
+      "title": "三个阶段可区分",
+      "method": "auto+screenshot",
+      "evidence": [
+        "S07",
+        "B02",
+        "B04",
+        "B05"
+      ]
+    },
+    {
+      "id": "V04",
+      "layer": "visual",
+      "gate": false,
+      "title": "三场景联动",
+      "method": "auto",
+      "evidence": [
+        "S03",
+        "S04",
+        "B08"
+      ]
+    },
+    {
+      "id": "V05",
+      "layer": "visual",
+      "gate": false,
+      "title": "动效克制且连续",
+      "method": "manual+screenshot",
+      "evidence": []
+    },
+    {
+      "id": "V06",
+      "layer": "visual",
+      "gate": false,
+      "title": "响应式不裁切",
+      "method": "auto",
+      "evidence": [
+        "S12",
+        "B12",
+        "B13"
+      ]
+    },
+    {
+      "id": "V07",
+      "layer": "visual",
+      "gate": false,
+      "title": "完成态清晰",
+      "method": "auto+screenshot",
+      "evidence": [
+        "B04",
+        "B05"
+      ]
+    },
+    {
+      "id": "V08",
+      "layer": "visual",
+      "gate": false,
+      "title": "界面完成度",
+      "method": "manual+screenshot",
+      "evidence": []
+    },
+    {
+      "id": "F01",
+      "layer": "code",
+      "gate": true,
+      "title": "直接打开可运行",
+      "method": "auto",
+      "evidence": [
+        "S01",
+        "B01",
+        "B14",
+        "B15"
+      ]
+    },
+    {
+      "id": "F02",
+      "layer": "code",
+      "gate": false,
+      "title": "自动完成三阶段",
+      "method": "auto",
+      "evidence": [
+        "S07",
+        "B02",
+        "B04"
+      ]
+    },
+    {
+      "id": "F03",
+      "layer": "code",
+      "gate": false,
+      "title": "重播",
+      "method": "auto",
+      "evidence": [
+        "B16"
+      ]
+    },
+    {
+      "id": "F04",
+      "layer": "code",
+      "gate": false,
+      "title": "暂停与继续",
+      "method": "auto",
+      "evidence": [
+        "B06",
+        "B07"
+      ]
+    },
+    {
+      "id": "F05",
+      "layer": "code",
+      "gate": false,
+      "title": "三档速度",
+      "method": "auto",
+      "evidence": [
+        "B17"
+      ]
+    },
+    {
+      "id": "F06",
+      "layer": "code",
+      "gate": false,
+      "title": "场景切换与键盘",
+      "method": "auto",
+      "evidence": [
+        "B08",
+        "B18"
+      ]
+    },
+    {
+      "id": "F07",
+      "layer": "code",
+      "gate": false,
+      "title": "减少动效",
+      "method": "auto",
+      "evidence": [
+        "S09",
+        "B09",
+        "B10"
+      ]
+    },
+    {
+      "id": "F08",
+      "layer": "code",
+      "gate": false,
+      "title": "语义与播报",
+      "method": "auto",
+      "evidence": [
+        "S06",
+        "B03"
+      ]
+    },
+    {
+      "id": "Q01",
+      "layer": "code",
+      "gate": true,
+      "title": "目标 60fps",
+      "method": "auto",
+      "evidence": [
+        "B11"
+      ]
+    },
+    {
+      "id": "Q02",
+      "layer": "code",
+      "gate": false,
+      "title": "时长与进度范围",
+      "method": "auto",
+      "evidence": [
+        "S14",
+        "B04",
+        "B17"
+      ]
+    },
+    {
+      "id": "Q03",
+      "layer": "code",
+      "gate": false,
+      "title": "零外部运行依赖",
+      "method": "auto",
+      "evidence": [
+        "S02",
+        "S13"
+      ]
+    },
+    {
+      "id": "Q04",
+      "layer": "code",
+      "gate": false,
+      "title": "运行稳定性与数据完整",
+      "method": "auto",
+      "evidence": [
+        "S03",
+        "S04",
+        "B14",
+        "B15"
+      ]
+    }
+  ]
+}

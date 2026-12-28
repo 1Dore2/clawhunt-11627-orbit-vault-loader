@@ -19,7 +19,7 @@ The implementation uses zero runtime dependencies and makes zero network calls.
 node verifier/run-all.mjs
 ```
 
-The suite checks static structure first, then uses Chrome DevTools Protocol on port 9222 with the dedicated `G:\ChromeDebug` profile. It validates file:// boot, the three-phase state machine, replay/pause/speed/scenario interactions, reduced motion, ARIA, responsive overflow, runtime errors, and a 120-frame animation sample.
+The suite checks static structure first, then uses Chrome DevTools Protocol on port 9222 with a temporary Chrome profile (override via `CHROME_PROFILE`). It validates file:// boot, the three-phase state machine, replay/pause/speed/scenario interactions, reduced motion, ARIA, responsive overflow, runtime errors, and a 120-frame animation sample.
 
 ## Deliverable map
 
